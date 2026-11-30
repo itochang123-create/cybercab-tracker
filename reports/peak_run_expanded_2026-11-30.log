@@ -1,0 +1,17 @@
+health: skipped
+peak cycles for 2026-11-30: 24 (am only 07:00-09:00) panel=panel_expanded.json frames=frames
+=== Peak monitor summary ===
+date (America/Chicago): 2026-11-30
+snapshots=5664 vehicles=38093 cybercabs_raw=53 cybercabs_deduped=53
+per_1k_vehicles=1.391  per_1k_snapshots=9.357 (deduped)
+95% interval on the day's rate: 1.042-1.82 per 1k vehicles (Poisson, 53 sightings)
+cams_ok=236 cams_offline=14 am_cycles=24 cams_with_cybercab=41
+notes: offline_cams=14
+DoD change: -56.0% vs 2026-11-29 (3.161)
+vs previous weekday: -40.6% vs 2026-11-25 (2.343)
+weekday_5d_ma (n=5): 1.706  dates=2026-11-20,2026-11-23,2026-11-24,2026-11-25,2026-11-30  vs prior weekday_5d 1.379 (+23.7%; 2026-11-13,2026-11-16,2026-11-17,2026-11-18,2026-11-19)
+  pooled rate over those days: 1.699 (95% 1.514-1.900; 306 sightings / 180136 vehicles)
+  robustness: without the highest day (2026-11-24, 2.392) the average is 1.534; median day 1.391
+  holidays left out like weekends: 2026-11-26,2026-11-27
+7d avg (n=7): 2.408
+offline camera ids: 1080,1461,1526,254,269,302,40,450,544,572,60,703,714,716
